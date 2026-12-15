@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This lab has moved.** It's now in the [AOOC course repository](https://github.com/DanielCreggOrganization/advanced-object-oriented-computing/tree/main/week04-collections). Do it in your AOOC workspace codespace. This repository is archived and no longer updated.
+
 # Java Collections Framework Lab
 
 In this lab you will learn about various collection types in Java, their features, and how to implement them.
